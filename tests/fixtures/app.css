@@ -1,0 +1,7 @@
+/* A stylesheet that breaks the colour rule on purpose, for the plugin's test. */
+@import 'tailwindcss';
+
+.card {
+	background: rgb(0 0 0 / 50%);
+	color: var(--fg);
+}

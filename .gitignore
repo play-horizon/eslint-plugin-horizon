@@ -1,0 +1,15 @@
+node_modules/
+/dist/
+/package/
+*.tgz
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.*
+
+# Vitest
+vitest.config.ts.timestamp-*

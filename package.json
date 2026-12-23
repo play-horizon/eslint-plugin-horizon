@@ -1,0 +1,67 @@
+{
+	"name": "eslint-plugin-horizon",
+	"version": "0.1.0",
+	"description": "ESLint rules that keep interface text and hardcoded colours out of Svelte components, scripts and stylesheets.",
+	"keywords": [
+		"eslint",
+		"eslintplugin",
+		"eslint-plugin",
+		"svelte",
+		"i18n",
+		"tailwindcss",
+		"design-tokens"
+	],
+	"homepage": "https://github.com/play-horizon/eslint-plugin-horizon#readme",
+	"license": "MIT",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/play-horizon/eslint-plugin-horizon.git"
+	},
+	"type": "module",
+	"files": [
+		"dist"
+	],
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"default": "./dist/index.js"
+		}
+	},
+	"scripts": {
+		"build": "tsc --project tsconfig.build.json",
+		"prepack": "tsc --project tsconfig.build.json && publint",
+		"check": "tsc --project tsconfig.json",
+		"test": "vitest run",
+		"lint": "prettier --check . && eslint .",
+		"format": "prettier --write ."
+	},
+	"dependencies": {
+		"@eslint/css-tree": "^4.1.5"
+	},
+	"peerDependencies": {
+		"eslint": "^10.0.0"
+	},
+	"devDependencies": {
+		"@eslint/css": "^2.0.1",
+		"@eslint/js": "^10.0.1",
+		"@types/node": "^26.6.12",
+		"eslint": "^10.17.0",
+		"eslint-config-prettier": "^10.2.0",
+		"eslint-plugin-svelte": "^3.24.1",
+		"prettier": "^3.10.3",
+		"publint": "^0.3.25",
+		"svelte": "^5.61.1",
+		"typescript": "^6.0.3",
+		"typescript-eslint": "^8.76.0",
+		"vite": "^8.4.6",
+		"vitest": "^5.1.2"
+	},
+	"devEngines": {
+		"runtime": {
+			"name": "node",
+			"version": ">=26.0.0",
+			"onFail": "error"
+		}
+	},
+	"packageManager": "pnpm@12.30.1"
+}
