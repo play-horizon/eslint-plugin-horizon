@@ -1,0 +1,6 @@
+{
+	"typescript": {
+		"reason": "typescript-eslint doesn't support TypeScript 7 yet (its typescript peer range stops at 6.0).",
+		"recheck": "2027-01-21"
+	}
+}
