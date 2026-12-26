@@ -9,6 +9,14 @@ Bug reports, fixes and new cases for the rules are welcome.
 - **A new rule or option**: open an issue first, with the code it is for.
 - **A new dependency**: open an issue first, with why it is needed, its licence and its size.
 
+## What you can change
+
+| Welcome as a pull request                                     | Open an issue first                    | Kept by the maintainers                       |
+| ------------------------------------------------------------- | -------------------------------------- | --------------------------------------------- |
+| A case a rule reports wrongly or misses, tests, documentation | A new rule or option, a new dependency | Workflows, releases and versions, the licence |
+
+What the maintainers keep still welcomes issues: report the problem, and one of us fixes it.
+
 ## Setup
 
 Requirements: Node.js 26 and pnpm 12, the versions CI uses (`.node-version`, and `packageManager` in
