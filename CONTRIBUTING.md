@@ -70,9 +70,17 @@ reports code it used to accept breaks the lint of the projects that use it: it i
 minor one below 1.0).
 
 When `package.json` on `main` holds a version with no `v<version>` tag, CI
-(`.github/workflows/ci.yml`) checks the code, packs the package, publishes it to npm with trusted
+(`.github/workflows/ci.yml`) checks the code, packs the package, stages it on npm with trusted
 publishing (no npm token is stored) and creates the GitHub release and its tag. A version already
-tagged publishes nothing.
+tagged stages nothing.
+
+A staged version can't be installed yet: an owner of the package approves it, with two-factor
+authentication, on npmjs.com or with npm 11.20 or later:
+
+```sh
+npm stage list eslint-plugin-horizon
+npm stage approve <stage id>
+```
 
 npm accepts a trusted publisher only for a package that exists, so the first version is published by
 hand, by an owner of the package:
@@ -87,7 +95,7 @@ the pull request of the next release is ready to merge:
 
 ```sh
 npm trust github eslint-plugin-horizon --repo play-horizon/eslint-plugin-horizon \
-  --file ci.yml --allow-publish
+  --file ci.yml --allow-stage-publish
 ```
 
 ## Scheduled workflows
