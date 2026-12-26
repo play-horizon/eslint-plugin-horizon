@@ -1,6 +1,6 @@
 {
 	"name": "eslint-plugin-horizon",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "ESLint rules that keep interface text and hardcoded colours out of Svelte components, scripts and stylesheets.",
 	"keywords": [
 		"eslint",
